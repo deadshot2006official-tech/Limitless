@@ -1,0 +1,12 @@
+/* External CSS File */
+p {
+    color: blue;
+}
+
+.text {
+    color: green;
+}
+
+#special {
+    color: red;
+}
